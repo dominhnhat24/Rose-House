@@ -1,7 +1,7 @@
-import { AppBar, Toolbar, Button, Box } from '@mui/material';
-import { Link } from 'react-router-dom';
-import PersonIcon from '@mui/icons-material/Person'; // Icon hình người cho nút đăng nhập
-//import logoSvg from '@/assets/logo.svg'; // Đường dẫn tới file SVG logo của bạn
+import { AppBar, Toolbar, Button, Box } from '@mui/material'
+import { Link } from 'react-router-dom'
+import PersonIcon from '@mui/icons-material/Person'
+import LogoSvg from '../assets/LogoSvg.svg'
 
 export default function Header() {
   return (
@@ -21,9 +21,8 @@ export default function Header() {
           component={Link} 
           to="/" 
           sx={{ display: 'flex', alignItems: 'center', gap: 1.5, textDecoration: 'none' }}
-        >
-          {/* Nếu bạn dùng file SVG */}
-          {/* <img src={logoSvg} alt="Rose House Logo" style={{ height: '40px' }} /> */}
+          >
+            <img src={LogoSvg} alt="Rose House Logo" style={{ height: '40px' }} />
         </Box>
 
         {/* 2. Cụm Menu ở giữa */}
